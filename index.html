@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nikhil Rajput — Full Stack Developer Portfolio</title>
+  <meta
+    name="description"
+    content="Interactive portfolio of Nikhil Rajput, Fullstack Developer with 3 years of experience in React, Next.js, NestJS, Node.js, Express.js, and multi-database systems."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress__bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- Ambient Cursor Spotlight -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="site-header__inner">
+      <a href="#hero" class="brand" aria-label="Nikhil Rajput Home">
+        <span class="brand__badge">NR</span>
+        <span class="brand__name">Nikhil Rajput</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link" data-section="about">About</a>
+        <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+        <a href="#work" class="nav-link" data-section="work">Work</a>
+        <a href="#experience" class="nav-link" data-section="experience">Experience</a>
+        <a href="#highlights" class="nav-link" data-section="highlights">Highlights</a>
+        <a href="#contact" class="nav-link nav-link--cta" data-section="contact">Contact</a>
+      </nav>
+
+      <div class="header-tools">
+        <button
+          type="button"
+          class="tool-pill"
+          id="headerResumeBtn"
+          title="View Resume"
+        >
+          <span>Resume ↓</span>
+        </button>
+
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobileMenuBtn"
+          aria-label="Open Navigation Menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#about" class="mobile-nav__link">01 · About</a>
+      <a href="#skills" class="mobile-nav__link">02 · Skills</a>
+      <a href="#work" class="mobile-nav__link">03 · Work</a>
+      <a href="#experience" class="mobile-nav__link">04 · Experience</a>
+      <a href="#highlights" class="mobile-nav__link">05 · Highlights</a>
+      <a href="#contact" class="mobile-nav__link">06 · Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero" id="hero">
+      <div class="hero__watermark" aria-hidden="true">NIKHIL</div>
+
+      <div class="hero__stage">
+        <!-- Animated Character -->
+        <div class="character-wrap" id="characterWrap">
+          <div class="character-aura" aria-hidden="true"></div>
+          <div class="character-figure" id="characterFigure">
+            <img
+              src="assets/nikhil-hero.png"
+              alt="Nikhil Rajput — Full Stack Developer"
+              class="character-img"
+              id="characterImg"
+            />
+          </div>
+          <div class="character-shadow" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <!-- Bottom Editorial Bar -->
+      <div class="hero__footer">
+        <div class="hero__identity reveal-up">
+          <p class="hero__eyebrow">NIKHIL RAJPUT · INDORE, INDIA</p>
+          <h1 class="hero__title">
+            <span class="hero__title-sans">Full Stack</span>
+            <span class="hero__title-serif">Developer.</span>
+          </h1>
+          <p class="hero__subtitle">
+            Creative developer · React, Next.js, NestJS &amp; scalable web architecture.
+          </p>
+        </div>
+
+        <div class="hero__actions reveal-up">
+          <a href="#about" class="btn btn--outline">
+            <span>About me</span>
+          </a>
+          <a href="#work" class="btn btn--dark">
+            <span>Explore work</span>
+            <span class="btn__arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 ABOUT SECTION -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <!-- Left Column: Bio & CTAs -->
+          <div class="about-bio reveal-up">
+            <div class="section-kicker">
+              <span class="section-num">01</span>
+              <span class="section-tag">ABOUT</span>
+            </div>
+
+            <h2 class="section-title">
+              Hi, I'm <em class="serif-italic">Nikhil.</em>
+            </h2>
+
+            <p class="lead-copy">
+              Dedicated Fullstack Developer with <strong>3 years of experience</strong> building high-impact web applications while constantly evolving my tech stack.
+            </p>
+            <p class="body-copy">
+              I thrive on the challenge of learning new systems and possess the decisiveness required to navigate complex development hurdles—architecting React and Next.js frontends backed by scalable NestJS, Express.js, and multi-database APIs.
+            </p>
+
+            <div class="about-pillars">
+              <div class="pillar-item">
+                <span class="pillar-icon">◆</span>
+                <span>Full Stack Web &amp; Admin Portals</span>
+              </div>
+              <div class="pillar-item">
+                <span class="pillar-icon">◆</span>
+                <span>2FA TOTP &amp; Role-Based Security</span>
+              </div>
+              <div class="pillar-item">
+                <span class="pillar-icon">◆</span>
+                <span>Multi-Platform E-Commerce &amp; Crypto APIs</span>
+              </div>
+            </div>
+
+            <div class="about-actions">
+              <button type="button" class="btn btn--dark" id="openResumeModalBtn">
+                <span>Resume</span>
+                <span aria-hidden="true">↓</span>
+              </button>
+              <a href="mailto:devnikhilsingh108@gmail.com" class="btn btn--outline">
+                <span>Email</span>
+                <span aria-hidden="true">→</span>
+              </a>
+              <a href="tel:+917724853618" class="btn btn--outline">
+                <span>Call</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Middle Column: Interactive Swinging Developer ID Badge -->
+          <div class="about-badge-col reveal-up">
+            <div class="lanyard-rig" id="lanyardRig" title="Move cursor to tilt ID card">
+              <div class="lanyard-strap" aria-hidden="true"></div>
+              <div class="lanyard-clip" aria-hidden="true"></div>
+
+              <div class="id-card" id="idCard">
+                <div class="id-card__glare" id="idCardGlare" aria-hidden="true"></div>
+                <div class="id-card__header">
+                  <span class="id-card__label">DEVELOPER ID</span>
+                  <span class="id-card__status">
+                    <span class="status-dot"></span>
+                    AVAILABLE
+                  </span>
+                </div>
+
+                <div class="id-card__body">
+                  <div class="id-card__photo-frame">
+                    <img src="assets/nikhil-avatar.png" alt="Nikhil Rajput ID Portrait" />
+                  </div>
+                  <h3 class="id-card__name">NIKHIL RAJPUT</h3>
+                  <p class="id-card__role">FullStack Developer</p>
+
+                  <div class="id-card__meta">
+                    <div>
+                      <span>EXPERIENCE</span>
+                      <strong>3 Years</strong>
+                    </div>
+                    <div>
+                      <span>BASE</span>
+                      <strong>Indore, IN</strong>
+                    </div>
+                    <div>
+                      <span>DEGREE</span>
+                      <strong>MCA (RGPV)</strong>
+                    </div>
+                    <div>
+                      <span>STACK</span>
+                      <strong>React · Nest</strong>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="id-card__footer">
+                  <div class="barcode" aria-hidden="true">
+                    <span></span><span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span><span></span>
+                  </div>
+                  <span class="id-card__serial">NR-2025-FS</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Quick Facts & Signature -->
+          <div class="about-facts-col reveal-up">
+            <div class="facts-card">
+              <p class="facts-card__kicker">QUICK FACTS</p>
+              <dl class="facts-list">
+                <div class="facts-row">
+                  <dt>Location</dt>
+                  <dd>Indore, India</dd>
+                </div>
+                <div class="facts-row">
+                  <dt>Experience</dt>
+                  <dd>3 Years Production</dd>
+                </div>
+                <div class="facts-row">
+                  <dt>Education</dt>
+                  <dd>MCA · RGPV, Bhopal</dd>
+                </div>
+                <div class="facts-row">
+                  <dt>Frontend</dt>
+                  <dd>React, Next.js, Redux</dd>
+                </div>
+                <div class="facts-row">
+                  <dt>Backend</dt>
+                  <dd>NestJS, Express, Node</dd>
+                </div>
+                <div class="facts-row">
+                  <dt>Databases</dt>
+                  <dd>Mongo, Postgres, MySQL</dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="handwritten-note">
+              <p class="handwritten-note__quote">
+                "From first component to full-stack production scale."
+              </p>
+              <span class="handwritten-note__sig">Nikhil Rajput</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 SKILLS SECTION: PERIODIC TABLE OF MY STACK -->
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-header-row reveal-up">
+          <div>
+            <div class="section-kicker">
+              <span class="section-num">02</span>
+              <span class="section-tag">SKILLS</span>
+            </div>
+            <h2 class="section-title">
+              The periodic table <em class="serif-italic">of my stack.</em>
+            </h2>
+            <p class="section-subtitle">
+              25 core technologies from my production toolkit. Filter by domain or hover and click any element to inspect usage.
+            </p>
+          </div>
+
+          <div class="skill-filters" role="tablist" aria-label="Skill Categories">
+            <button type="button" class="filter-pill is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button type="button" class="filter-pill" data-filter="frontend" role="tab" aria-selected="false">Frontend</button>
+            <button type="button" class="filter-pill" data-filter="backend" role="tab" aria-selected="false">Backend</button>
+            <button type="button" class="filter-pill" data-filter="database" role="tab" aria-selected="false">Databases</button>
+            <button type="button" class="filter-pill" data-filter="tools" role="tab" aria-selected="false">Tools &amp; Agile</button>
+          </div>
+        </div>
+
+        <div class="periodic-layout reveal-up">
+          <div class="periodic-grid" id="periodicGrid" role="grid" aria-label="Periodic table of skills">
+            <!-- Populated by app.js -->
+          </div>
+
+          <aside class="skill-inspector" id="skillInspector" aria-live="polite">
+            <div class="inspector-top">
+              <span class="inspector-badge" id="inspectorCategory">FRONTEND</span>
+            </div>
+
+            <div class="inspector-element">
+              <div class="inspector-tile" id="inspectorTile">
+                <span class="inspector-tile__num" id="inspectorNum">02</span>
+                <span class="inspector-tile__sym" id="inspectorSym">Rc</span>
+              </div>
+              <div>
+                <h3 class="inspector-name" id="inspectorName">React.js</h3>
+                <p class="inspector-exp" id="inspectorExp">Primary UI Framework · 3 Years</p>
+              </div>
+            </div>
+
+            <p class="inspector-desc" id="inspectorDesc">
+              Architected interactive ERP dashboards, Material UI admin portals, and scalable e-commerce shopping flows.
+            </p>
+
+            <div class="inspector-meter">
+              <div class="inspector-meter__row">
+                <span>Production Depth</span>
+                <strong id="inspectorLevelText">95%</strong>
+              </div>
+              <div class="inspector-meter__track">
+                <div class="inspector-meter__fill" id="inspectorLevelBar" style="width: 95%"></div>
+              </div>
+            </div>
+
+            <div class="inspector-projects">
+              <span class="inspector-projects__label">APPLIED IN</span>
+              <div class="inspector-tags" id="inspectorProjects">
+                <span>Project ERP</span>
+                <span>Al-Futtaim Auto</span>
+                <span>TravelbyBit</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 WORK SECTION: INTERACTIVE PROJECT ACCORDION WITH IMAGES -->
+    <section class="section work-section" id="work">
+      <div class="container">
+        <div class="section-header-row reveal-up">
+          <div>
+            <div class="section-kicker">
+              <span class="section-num">03</span>
+              <span class="section-tag">WORK · 5 PRODUCTION PROJECTS</span>
+            </div>
+            <h2 class="section-title">
+              Things <em class="serif-italic">I've built.</em>
+            </h2>
+          </div>
+          <p class="work-hint">Select any card to expand project visuals &amp; interactive tools</p>
+        </div>
+
+        <div class="project-deck reveal-up" id="projectDeck">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 TIMELINE SECTION: EDUCATION & EXPERIENCE -->
+    <section class="section timeline-section" id="experience">
+      <div class="container">
+        <div class="section-header-row reveal-up">
+          <div>
+            <div class="section-kicker">
+              <span class="section-num">04</span>
+              <span class="section-tag">TIMELINE</span>
+            </div>
+            <h2 class="section-title">
+              Education &amp; <em class="serif-italic">experience.</em>
+            </h2>
+          </div>
+
+          <div class="timeline-controls">
+            <button type="button" class="step-btn" id="timelinePrevBtn" aria-label="Previous Milestone">←</button>
+            <div class="timeline-years" id="timelineYearPills" role="tablist" aria-label="Timeline Years">
+              <!-- Populated by app.js -->
+            </div>
+            <button type="button" class="step-btn" id="timelineNextBtn" aria-label="Next Milestone">→</button>
+          </div>
+        </div>
+
+        <div class="timeline-stage reveal-up">
+          <div class="timeline-card" id="timelineCard">
+            <!-- Populated by app.js -->
+          </div>
+          <div class="timeline-giant-year" id="timelineGiantYear" aria-hidden="true">2025</div>
+        </div>
+
+        <div class="timeline-track" aria-hidden="true">
+          <div class="timeline-track__fill" id="timelineTrackFill"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 HIGHLIGHTS SECTION: ARCHITECTURE DECK & IMPACT -->
+    <section class="section highlights-section" id="highlights">
+      <div class="container">
+        <div class="highlights-split reveal-up">
+          <div class="highlights-intro">
+            <div class="section-kicker">
+              <span class="section-num">05</span>
+              <span class="section-tag">CAPABILITIES</span>
+            </div>
+            <h2 class="section-title">
+              Always <em class="serif-italic">evolving.</em>
+            </h2>
+            <p class="body-copy">
+              Core engineering strengths honed across 3 years of full-stack software development, enterprise ERP security, and multi-platform web commerce.
+            </p>
+            <div class="deck-nav">
+              <button type="button" class="step-btn" id="capPrevBtn" aria-label="Previous Capability">↑</button>
+              <span class="deck-counter" id="capCounter">01 / 05</span>
+              <button type="button" class="step-btn" id="capNextBtn" aria-label="Next Capability">↓</button>
+            </div>
+          </div>
+
+          <div class="stacked-deck" id="capabilityDeck">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+
+        <div class="impact-block reveal-up">
+          <div class="section-kicker">
+            <span class="section-num">06</span>
+            <span class="section-tag">MILESTONES</span>
+          </div>
+          <h2 class="section-title">
+            Proud <em class="serif-italic">impact.</em>
+          </h2>
+
+          <div class="impact-grid">
+            <article class="impact-card">
+              <div class="impact-card__top">
+                <span class="impact-badge">EXPERIENCE</span>
+                <span class="impact-num">3+</span>
+              </div>
+              <h3>Years Fullstack</h3>
+              <p>Production software engineering at Startappss Pvt Ltd. &amp; ESP Softtech Pvt Ltd.</p>
+            </article>
+
+            <article class="impact-card">
+              <div class="impact-card__top">
+                <span class="impact-badge">DELIVERY</span>
+                <span class="impact-num">05</span>
+              </div>
+              <h3>Major Platforms</h3>
+              <p>Shipped ERP, HowSociable CMS, GTP Token, Al-Futtaim Auto, and TravelbyBit.</p>
+            </article>
+
+            <article class="impact-card">
+              <div class="impact-card__top">
+                <span class="impact-badge">SCALE</span>
+                <span class="impact-num">6→1</span>
+              </div>
+              <h3>Websites Merged</h3>
+              <p>Consolidated 6 separate portals into Al-Futtaim Auto's unified Dubai e-commerce hub.</p>
+            </article>
+
+            <article class="impact-card">
+              <div class="impact-card__top">
+                <span class="impact-badge">SECURITY</span>
+                <span class="impact-num">2FA</span>
+              </div>
+              <h3>TOTP Auth</h3>
+              <p>Architected Google Authenticator 2FA &amp; role-based access control for ERP.</p>
+            </article>
+
+            <article class="impact-card">
+              <div class="impact-card__top">
+                <span class="impact-badge">FINTECH</span>
+                <span class="impact-num">1.5%</span>
+              </div>
+              <h3>Fee Savings</h3>
+              <p>Enabled BTC, BNB, LTC &amp; USDT payments on TravelbyBit to bypass card surcharges.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 CONTACT SECTION -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal-up">
+          <div class="contact-card__left">
+            <div class="section-kicker">
+              <span class="section-num">07</span>
+              <span class="section-tag">CONTACT</span>
+            </div>
+            <h2 class="section-title">
+              Let's build something <em class="serif-italic">impactful.</em>
+            </h2>
+            <p class="body-copy">
+              Available for Fullstack Developer, React / Next.js, and NestJS / Node.js roles or high-impact engineering collaborations.
+            </p>
+
+            <div class="contact-details">
+              <div class="contact-row">
+                <div>
+                  <span class="contact-row__label">EMAIL</span>
+                  <a href="mailto:devnikhilsingh108@gmail.com" class="contact-row__value">devnikhilsingh108@gmail.com</a>
+                </div>
+                <button type="button" class="copy-btn" data-copy="devnikhilsingh108@gmail.com">Copy</button>
+              </div>
+
+              <div class="contact-row">
+                <div>
+                  <span class="contact-row__label">PHONE</span>
+                  <a href="tel:+917724853618" class="contact-row__value">+91 7724853618</a>
+                </div>
+                <button type="button" class="copy-btn" data-copy="+917724853618">Copy</button>
+              </div>
+
+              <div class="contact-row">
+                <div>
+                  <span class="contact-row__label">ADDRESS</span>
+                  <span class="contact-row__value">425G-2 Shiv City, Rau, Indore 452012</span>
+                </div>
+                <button type="button" class="copy-btn" data-copy="425G-2 Shiv City Rau Indore 452012">Copy</button>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm">
+            <h3 class="contact-form__title">Quick Message</h3>
+            <label class="field">
+              <span>Your Name</span>
+              <input type="text" name="name" placeholder="Hiring Manager / Founder" required />
+            </label>
+            <label class="field">
+              <span>Your Email</span>
+              <input type="email" name="email" placeholder="you@company.com" required />
+            </label>
+            <label class="field">
+              <span>Message</span>
+              <textarea name="message" rows="4" placeholder="Hi Nikhil, we'd love to discuss a Fullstack Developer role..." required></textarea>
+            </label>
+            <div class="contact-form__actions">
+              <button type="submit" class="btn btn--dark">Send via Email Client →</button>
+              <a href="assets/Nikhil_Rajput_Resume.pdf" download="Nikhil_Rajput_Resume.pdf" class="btn btn--outline">
+                Download PDF ↓
+              </a>
+            </div>
+          </form>
+        </div>
+
+        <footer class="site-footer">
+          <span>© 2025–2026 Nikhil Rajput · FullStack Developer</span>
+          <span>Indore, India · Fullstack Portfolio</span>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- RESUME PREVIEW MODAL -->
+  <div class="modal-backdrop" id="resumeModal" hidden role="dialog" aria-modal="true" aria-labelledby="resumeModalTitle">
+    <div class="modal-sheet">
+      <div class="modal-sheet__header">
+        <div>
+          <span class="section-tag">OFFICIAL RESUME</span>
+          <h3 id="resumeModalTitle">Nikhil Rajput — FullStack Developer</h3>
+        </div>
+        <div class="modal-sheet__actions">
+          <a href="assets/Nikhil_Rajput_Resume.pdf" download="Nikhil_Rajput_Resume.pdf" class="btn btn--dark btn--sm">
+            Download PDF ↓
+          </a>
+          <button type="button" class="step-btn" id="closeResumeModalBtn" aria-label="Close Resume Modal">✕</button>
+        </div>
+      </div>
+      <div class="modal-sheet__body">
+        <iframe src="assets/Nikhil_Rajput_Resume.pdf" title="Nikhil Rajput Resume PDF" class="resume-frame"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
